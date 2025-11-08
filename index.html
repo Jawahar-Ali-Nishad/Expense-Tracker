@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Expense Tracker</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <span>Expense Tracker</span>
+        </nav>
+        <section class="summary">
+            <span class="span1">Income </span>
+            <span class="text-danger">Expense </span>
+            <span class="">Net Balance</span>
+        </section>
+    </header>
+
+    <main class="entry">
+        <section class="left">
+        <p class="ps-2 pt-2 text-white fs-4 text-align-center">➕Entry Sheet</p>
+        <div class="toggler">
+            <button class="btn toggle-btn" id="income-btn">📈Income entry</button>
+        <button class="btn toggle-btn" id="expense-btn">📉Expense entry</button>
+        </div>
+        <section class="expentry" id="entry">
+            <h4 class="my-2">Expense Entry</h4>
+            <form id="expense-form">
+                <label for="desc">Description📜
+                    <input type="text" placeholder="What's this For?" id="desc" name="desc">
+                </label><br><br>
+
+                <label for="Amount">
+                    Amount
+                    <input type="number" id="amount" placeholder="₹00.0" required>
+                </label><br><br>
+                <label for="category">
+                 Category
+                    <select id="category">
+                        <option value="" disabled selected>Select category</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="food">Food</option>
+                        <option value="petrol">Petrol</option>
+                        <option value="transport">Transport</option>
+                        <option value="investment">Investment</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="vacation">Vacation</option>
+                        <option value="Donate">Donate</option>
+                    </select>
+                </label><br><br>
+
+                <label for="date">
+                    Date
+                    <input type="date" id="date" required>
+                </label><br><br>
+
+                <button class="add btn" id="expensebtn">Add Entry</button>
+            </form>
+        </section>
+        <section class="incentry" id="entry">
+            <h4 class="my-2">Income Entry</h4>
+            <form id="income-form">
+                <label for="desc">Description📜
+                    <input type="text" placeholder="What's this For?" id="inc-desc" name="desc">
+                </label><br><br>
+
+                <label for="Amount">
+                    Amount
+                    <input type="number" id="inc-amount" placeholder="₹00.0" required>
+                </label><br><br>
+                <label for="category">
+                 Category
+                    <select id="inc-category">
+                        <option value="" disabled selected>Select category</option>
+                        <option value="salary">Salary</option>
+                        <option value="bonus">Bonus</option>
+                        <option value="reward">Reward</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="gift">Gift</option>
+                        <option value="sales">Sales</option>
+                        <option value="government">Government</option>
+                        <option value="profit">Profit</option>
+                    </select>
+                </label><br><br>
+
+                <label for="date">
+                    Date
+                    <input type="date" id="inc-date" required>
+                </label><br><br>
+
+                <button type="submit" class="add btn" id="incomebtn">Add Entry</button>
+            </form>
+          </section>
+        </section>
+        <aside class="transactions">
+            <section class="toggler">
+             <button class="btn toggle-btn" id="exptrans-btn">Expense Transaction</button>
+             <button class="btn toggle-btn" id="inctrans-btn">Income Transaction</button>
+             <button class="btn toggle-btn" id="alltrans-btn">All Transaction</button>
+             <button class="btn toggle-btn" id="chart-btn">Chart</button>
+            </section>
+         <section class="exptrans">
+      
+         </section>
+         <section class="inctrans">
+    
+         </section>
+         <section class="alltrans">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+               <h3>All Transactions</h3>
+               <button class="btn btn-danger" id="reset-btn" style="margin-right: 20px;">Reset All</button>
+            </div>
+         </section>
+         <section class="chart">
+            <div class="chart-container glass" style="width: 80%; max-width: 600px; margin: 40px auto; padding: 20px;">
+             <canvas id="expenseChart"></canvas>
+
+            </div>
+
+        </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p class="copyright"></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+      background: linear-gradient(135deg, #2b1055, #4c6baf);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+nav{
+    height: 40px;
+     background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1.4rem;
+    padding-top: 2px;
+    padding-left: 10px;
+}
+
+nav span{
+    font-weight: bold;
+    position:relative;
+    left: 45%;
+}
+.span1{
+    color: rgb(10, 218, 10)!important;
+}
+
+.summary{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+    font-size: 1.8rem;
+    margin-top: 30px;
+}
+
+.summary span{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.left{
+     margin: 30px;
+    height: 410px;
+    width: 40%;
+ background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+aside{
+     margin: 30px;
+    height: 410px;
+    width: 40%;
+ background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.toggler{
+    border-radius: 4%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.toggle-btn{
+    border: 1px solid rgb(255, 255, 255,.3);
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255,.4)!important ;
+    color: white !important;
+}
+.toggle-btn:hover{
+    background-color:rgb(128, 147, 255) !important ;
+    cursor: pointer;
+}
+.toggle-btn:active{
+    background-color: rgb(63, 30, 126) !important;
+}
+.toggle-btn:focus{
+    background-color: rgb(255, 255, 255,.5);
+}
+
+form{
+    padding-left: 10px;
+    padding-bottom: 15px;
+}
+#entry{
+    font-size: 1rem;
+    color: white;
+    margin-left: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    height: 30px;
+    width: 250px;
+    background-color:rgb(255, 255, 255,.3) ;
+    border: 1.5px solid black;
+    border-radius: 5px;
+}
+
+select{
+    height: 30px;
+    width: 250px;
+    background-color:rgb(255, 255, 255,.3) ;
+    border: 1.5px solid black;
+    border-radius: 5px;   
+}
+option{
+    background-color:rgb(214, 159, 159) ;
+}
+
+.add{
+    position: relative;
+    left: 70%;
+    background-color: rgba(21, 255, 0) !important;
+    border-radius: 10px !important;
+}
+
+.exptrans, .inctrans, .alltrans {
+    height: 340px; 
+    overflow-y: auto; 
+    padding: 10px;
+}
+
+.chart {
+    height: auto;
+    overflow-y: visible;
+    padding: 10px;
+}
+
+.exptrans::-webkit-scrollbar, 
+.inctrans::-webkit-scrollbar, 
+.alltrans::-webkit-scrollbar {
+    width: 8px;
+}
+
+.exptrans::-webkit-scrollbar-track,
+.inctrans::-webkit-scrollbar-track,
+.alltrans::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.exptrans::-webkit-scrollbar-thumb,
+.inctrans::-webkit-scrollbar-thumb,
+.alltrans::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
